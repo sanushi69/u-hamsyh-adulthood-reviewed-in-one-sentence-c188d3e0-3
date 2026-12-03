@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "id": "A",
+      "text": "One star: I have a favourite burner on the stove, and I will defend it.",
+      "words": 15,
+      "chars": 71
+    },
+    {
+      "id": "B",
+      "text": "One star: fun now requires a calendar invite.",
+      "words": 8,
+      "chars": 45
+    },
+    {
+      "id": "C",
+      "text": "One star: I own a drawer of cables for devices that no longer exist.",
+      "words": 14,
+      "chars": 68
+    }
+  ],
+  "builder_gate": {
+    "method": "Each candidate judged head-to-head against each of the 10 proxy neighbours using the brief's criteria in order (1 funny+honest review, 2 real joke from recognizable truth, 3 specific experience, 4 store-review voice, 5 fewest words).",
+    "scores": {
+      "A": "10/10 \u2014 beats every neighbour: the vague/slogan titles (741, 742, 744, 745, 747, 749, 750) lose on criterion 1; 743 (no-manual) is a saturated generic complaint, less specific than a favourite burner; 748 (subscription) is a saturated cluster and padded; 746 (my E2 Netflix) is the closest call \u2014 burner wins narrowly on criteria 1-2, a fresher, more absurd image with a funnier closer ('I will defend it').",
+      "B": "9/10 \u2014 beats 9 of 10; loses narrowly to 746 (E2 Netflix), whose check-in joke lands a bigger laugh than the calendar-invite line, though B is the shortest and most quotable of the three.",
+      "C": "10/10 \u2014 beats every neighbour on criterion 3 (the drawer of cables for dead devices is the broadest universal wince); beats 746 narrowly on criterion 3, though its joke is gentler than A's."
+    },
+    "winner": "A",
+    "tiebreak": "A and C both 10/10. A wins the tiebreak on criterion 1 (most important): 'I will defend it' is the bigger laugh, and 'favourite burner' is the more distinctive angle \u2014 a junk drawer of cables is a known meme other entrants may also have written, while nobody else defends a stove burner."
+  }
+}

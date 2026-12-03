@@ -1,0 +1,16 @@
+{
+  "note": "Blind rounds: full leaderboard returns empty. Proxy top 10 = the 10 neighbours around E2 (rank 746) from rounds/board after R2 (2,429 ranked). E3 must beat these to climb toward the top 500.",
+  "source": "rounds/board after round 2 of 3, ranks 741-750",
+  "entries": [
+    {"rank": 741, "handle": "@junakin", "title": "One Star Freedom"},
+    {"rank": 742, "handle": "@dondasco", "title": "One-star review of adulthood"},
+    {"rank": 743, "handle": "@diep-anh-nguyen", "title": "One star: no manual, falls apart daily"},
+    {"rank": 744, "handle": "@lively-meteor-67", "title": "Exact Signal"},
+    {"rank": 745, "handle": "@anna-ni", "title": "One star: advertised freedom"},
+    {"rank": 746, "handle": "@sanushi69", "title": "One star: Netflix, asking if I'm still watching", "text": "One star: the only one who checks on me these days is Netflix, asking if I'm still watching.", "mine_e2": true},
+    {"rank": 747, "handle": "@tidy-pika-38", "title": "Constant Magnet"},
+    {"rank": 748, "handle": "@ahid-fattah", "title": "The Free Trial Ended at Eighteen — adulthood reviewed as a subscription nobody can cancel"},
+    {"rank": 749, "handle": "@daring-comet-74-5352", "title": "Fleet Lever"},
+    {"rank": 750, "handle": "@rapid-lynx-40", "title": "Agile Mirror"}
+  ]
+}

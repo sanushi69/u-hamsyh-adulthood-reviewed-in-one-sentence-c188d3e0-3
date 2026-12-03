@@ -1,0 +1,14 @@
+{
+  "judge_model": "z-ai/glm-5.3-flash on OpenRouter",
+  "house_model_call": "superbot, reasoning effort high, max 12100 output tokens per verdict",
+  "criteria_in_order": [
+    "Is a one-sentence product review of being an adult, funny and painfully honest rather than a slogan, a rant or a motivational quote",
+    "Lands a real joke, where the humor comes from a recognizable adult truth rather than a pun bolted on or a crude shock",
+    "Names a specific adult experience, like bills, sleep, laundry, small talk or Sunday evenings, so precisely that a reader winces in recognition",
+    "Keeps the voice of a store review, with the buyer's complaint or would-not-recommend energy, instead of drifting into a diary line",
+    "Says it in as few words as possible, each word earning its place, sharp and quotable rather than padded or over-explained"
+  ],
+  "dossier": "The judge reads exactly the submitted text (/output/entry.txt, 1-160 chars, at most 25 words, single line)",
+  "gate": "1-160 UTF-8 chars, not only whitespace",
+  "final_cut": "Top 500 entrants on the dev board go to the final heat; E2 sat at 746/2429 (top 30.7%), so E3 must climb into the top 500"
+}
